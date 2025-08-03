@@ -6,39 +6,39 @@ A modern, responsive web application designed for cloud engineering interns and 
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-3-38B2AC?style=for-the-badge&logo=tailwind-css)
 
-## ✨ Features
+##  Features
 
-### 🔐 Authentication
+### Authentication
 - Secure login system with hardcoded demo credentials
 - Session management and route protection
 - Access denied handling with user feedback
 
-### 📊 Access Logs Monitoring
+### Access Logs Monitoring
 - Real-time access log viewing
 - Interactive table with sorting and filtering
 - Status-based filtering (Success/Failed attempts)
 - Expandable detailed view with IP addresses and user agents
 - Color-coded status indicators
 
-### 🌘 Dark Mode Support
+### Dark Mode Support
 - System preference detection
 - Manual theme switching
 - Smooth transitions between themes
 - Persistent theme selection
 
-### 📱 Responsive Design
+### Responsive Design
 - Mobile-first approach
 - Adaptive layouts for desktop, tablet, and mobile
 - Touch-friendly interactions
 - Optimized for all screen sizes
 
-### 🧪 System Monitoring
+### System Monitoring
 - Health check API endpoint (`/api/health`)
 - Real-time system status monitoring
 - Auto-refresh capabilities
 - Visual status indicators
 
-## 🚀 Tech Stack
+##Tech Stack
 
 - **Framework**: Next.js 15 (App Router)
 - **Language**: TypeScript
@@ -48,7 +48,7 @@ A modern, responsive web application designed for cloud engineering interns and 
 - **Icons**: Lucide React
 - **Font**: Inter (Google Fonts)
 
-## 📦 Installation
+##Installation
 
 1. **Clone the repository**
    \`\`\`bash
@@ -77,14 +77,14 @@ A modern, responsive web application designed for cloud engineering interns and 
 4. **Open your browser**
    Navigate to [http://localhost:3000](http://localhost:3000)
 
-## 🔑 Demo Credentials
+##Demo Credentials
 
 For testing purposes, use these hardcoded credentials:
 
 - **Username**: `admin`
 - **Password**: `admin123`
 
-## 📁 Project Structure
+##Project Structure
 
 \`\`\`
 smart-access-log-viewer/
@@ -111,7 +111,7 @@ smart-access-log-viewer/
 └── public/                       # Static assets
 \`\`\`
 
-## 🛠️ Available Scripts
+##  Available Scripts
 
 - `npm run dev` - Start development server
 - `npm run build` - Build for production
@@ -119,7 +119,7 @@ smart-access-log-viewer/
 - `npm run lint` - Run ESLint
 - `npm run type-check` - Run TypeScript compiler
 
-## 🔧 Configuration
+## Configuration
 
 ### Environment Variables
 
@@ -160,7 +160,7 @@ const handleLogin = (username: string, password: string) => {
 }
 \`\`\`
 
-## 🌐 API Endpoints
+## API Endpoints
 
 ### Health Check
 - **Endpoint**: `GET /api/health`
@@ -179,7 +179,7 @@ const handleLogin = (username: string, password: string) => {
   }
   \`\`\`
 
-## 🎨 Design System
+##  Design System
 
 ### Colors
 - **Primary**: Blue (#2563eb)
@@ -192,7 +192,7 @@ const handleLogin = (username: string, password: string) => {
 - **Headings**: Font weights 600-700
 - **Body**: Font weight 400-500
 
-## 🚀 Deployment
+## Deployment
 
 ### Vercel (Recommended)
 1. Push your code to GitHub
@@ -206,7 +206,7 @@ The application can be deployed to any platform that supports Next.js:
 - DigitalOcean App Platform
 - AWS Amplify
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -214,25 +214,25 @@ The application can be deployed to any platform that supports Next.js:
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 📝 License
+##  License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 👥 Authors
+## Authors
 
 - **Zeex AI Cloud Interns** - *Initial work*
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - [Next.js](https://nextjs.org/) for the amazing React framework
 - [Tailwind CSS](https://tailwindcss.com/) for the utility-first CSS framework
 - [shadcn/ui](https://ui.shadcn.com/) for the beautiful UI components
 - [Lucide](https://lucide.dev/) for the icon library
 
-## 📞 Support
+## Support
 
 If you have any questions or need help, please open an issue on GitHub or contact the development team.
 
 ---
 
-**Built with ❤️ by Zeex AI Cloud Interns**
+**Built with by Zeex AI Cloud Interns**
